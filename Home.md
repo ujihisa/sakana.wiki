@@ -2,3 +2,9 @@
     * https://www.zukan-bouz.com/syu/%E3%82%A4%E3%83%88%E3%83%A8%E3%83%AA%E3%83%80%E3%82%A4
 * 2017-11-19 レンコ鯛 長崎 バターソテー
     * https://www.zukan-bouz.com/syu/%E3%82%AD%E3%83%80%E3%82%A4
+
+
+## TODO
+
+* アオリイカ https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AA%E3%83%AA%E3%82%A4%E3%82%AB
+* http://mokuyouichi.com/
